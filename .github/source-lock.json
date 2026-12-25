@@ -1,101 +1,101 @@
 {
   "mihomo": {
-    "created_at": "2026-12-11T16:35:00Z",
+    "created_at": "2026-12-24T12:04:35Z",
     "immutable": false,
     "oracle_assets": {
       "linux-386": {
-        "digest": "sha256:139ca52dd4514cbe27e49643885005e82058e9a52ec966d71ee4bf971a901423",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-386-v1.19.35.gz",
-        "id": 869492475,
-        "name": "mihomo-linux-386-v1.19.35.gz",
-        "size": 21322459
+        "digest": "sha256:c5f75cbeef90ec632c03a03987725ede1036c8b72b03873d64bc16e67013b530",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-386-v1.19.36.gz",
+        "id": 934756334,
+        "name": "mihomo-linux-386-v1.19.36.gz",
+        "size": 23599993
       },
       "linux-amd64": {
-        "digest": "sha256:9380a643f794c115f4ac25ee6a78267e88992290222dea2b3e3523ae5e622ccb",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.gz",
-        "id": 869492416,
-        "name": "mihomo-linux-amd64-v1-v1.19.35.gz",
-        "size": 22782307
+        "digest": "sha256:5777e4707c64d3b49767509e052783345353d676df04652c50ac4795526f2f0d",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-v1-v1.19.36.gz",
+        "id": 934756538,
+        "name": "mihomo-linux-amd64-v1-v1.19.36.gz",
+        "size": 25160077
       },
       "linux-arm64": {
-        "digest": "sha256:c905e5b269be631c0b0335ea23e26693d168f01ffc6bedcd818f6e7fa86fcf94",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-arm64-v1.19.35.gz",
-        "id": 869492377,
-        "name": "mihomo-linux-arm64-v1.19.35.gz",
-        "size": 20698645
+        "digest": "sha256:8ded8c0519e8c10cecdc0e41f1317e798c47947f7337c91a562600ab3ce60925",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-arm64-v1.19.36.gz",
+        "id": 934757548,
+        "name": "mihomo-linux-arm64-v1.19.36.gz",
+        "size": 22864950
       },
       "linux-armv7": {
-        "digest": "sha256:d25c93042cbb908e84b48a02eb048fd134954d275b79fbe60d1da726614c8a68",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-armv7-v1.19.35.gz",
-        "id": 869492402,
-        "name": "mihomo-linux-armv7-v1.19.35.gz",
-        "size": 21064406
+        "digest": "sha256:e280af3d2ddec6b0d9d41d11c3369cd5e12104668750c1f044ec62375192df6c",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-armv7-v1.19.36.gz",
+        "id": 934757835,
+        "name": "mihomo-linux-armv7-v1.19.36.gz",
+        "size": 23308791
       },
       "macos-amd64": {
-        "digest": "sha256:567882f7d0d037947046a572c5c89e647f9e1fb4d66274f6ecb3d31e880acc4d",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-darwin-amd64-v1-v1.19.35.gz",
-        "id": 869492469,
-        "name": "mihomo-darwin-amd64-v1-v1.19.35.gz",
-        "size": 22234895
+        "digest": "sha256:727873a0c8d978bee015dfd2c14d89dac65b8b8e64b4e9af269566d50800d527",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-darwin-amd64-v1-v1.19.36.gz",
+        "id": 934755081,
+        "name": "mihomo-darwin-amd64-v1-v1.19.36.gz",
+        "size": 24635393
       },
       "macos-arm64": {
-        "digest": "sha256:82964a173f0c8741e22cf361dd9b78da1e8840c02ec0a1af6b5aa849a684aed7",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-darwin-arm64-v1.19.35.gz",
-        "id": 869492457,
-        "name": "mihomo-darwin-arm64-v1.19.35.gz",
-        "size": 20665854
+        "digest": "sha256:49ef7ee8877093f645c1c3b233af7846411591fca2c02c95e9626ae558536acb",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-darwin-arm64-v1.19.36.gz",
+        "id": 934755693,
+        "name": "mihomo-darwin-arm64-v1.19.36.gz",
+        "size": 22903729
       },
       "windows-386": {
-        "digest": "sha256:0b1c077a61c8580ae5d679f48ff8366b8bfddd8862dfbdc9319b86ccce816527",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-386-v1.19.35.zip",
-        "id": 869492344,
-        "name": "mihomo-windows-386-v1.19.35.zip",
-        "size": 21385218
+        "digest": "sha256:af2953bb43ee0eb8d64d0937c5d8caccf23718c80896e2d7e582c75348d7f9c5",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-windows-386-v1.19.36.zip",
+        "id": 934759720,
+        "name": "mihomo-windows-386-v1.19.36.zip",
+        "size": 23742046
       },
       "windows-amd64": {
-        "digest": "sha256:41c6bb95874d4975a4438e7afbebbb148cfc3167bf81d421a7243ceb9a338962",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-amd64-v1-v1.19.35.zip",
-        "id": 869492336,
-        "name": "mihomo-windows-amd64-v1-v1.19.35.zip",
-        "size": 22436760
+        "digest": "sha256:a8d1ed596cf647bcc6075a4b277c75b5a11335e4c8d894efc3d663c412f99da1",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-windows-amd64-v1-v1.19.36.zip",
+        "id": 934760131,
+        "name": "mihomo-windows-amd64-v1-v1.19.36.zip",
+        "size": 24858494
       }
     },
     "oracle_profile": "published-platforms-v1",
-    "published_at": "2026-12-12T09:47:27Z",
-    "release_id": 479349345,
-    "release_url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
+    "published_at": "2026-12-24T13:46:01Z",
+    "release_id": 496169327,
+    "release_url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36",
     "repository": "MetaCubeX/mihomo",
     "required_assets": {
       "toolchain": {
-        "digest": "sha256:86e9a012af863f1c51f1fcff23582809427126f829dc2bd1ec0529534ce026e7",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/toolchain.tar.gz",
-        "id": 869492320,
+        "digest": "sha256:82bbb9235d8b0149921da09c1f18adb90a946edb86921ba53fc2100382d6373e",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/toolchain.tar.gz",
+        "id": 934760927,
         "name": "toolchain.tar.gz",
-        "size": 67958877
+        "size": 67936676
       },
       "vendor": {
-        "digest": "sha256:656ef72051b6a7580e260c72574843489ee8fcb454bacfefdd32f92609916da6",
-        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/vendor.tar.gz",
-        "id": 869492329,
+        "digest": "sha256:8df4d3ed9f6234dab117bfa3b27936ea0d05ef9dcbe3aa94d031c95b6498dc91",
+        "download_url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/vendor.tar.gz",
+        "id": 934760951,
         "name": "vendor.tar.gz",
-        "size": 17532210
+        "size": 18649598
       }
     },
-    "tag": "v1.19.35",
+    "tag": "v1.19.36",
     "tag_identity": {
       "annotated_tags": [],
-      "commit": "af0c8cd6fe314e01cad8bb6bfbe3df717262a1a0",
+      "commit": "d3dadabf36a8bc9b957f3b023e2b41d47cc17cd0",
       "commit_verification": {
         "reason": "valid",
         "verified": true,
-        "verified_at": "2026-12-11T16:35:01Z"
+        "verified_at": "2026-12-24T12:04:35Z"
       },
-      "ref_object_sha": "af0c8cd6fe314e01cad8bb6bfbe3df717262a1a0",
+      "ref_object_sha": "d3dadabf36a8bc9b957f3b023e2b41d47cc17cd0",
       "ref_object_type": "commit",
-      "tree": "cd07c052af3b35000a509623f58dc7ff2247f098"
+      "tree": "989921e71832bdd583c693fbe8612f9279d7ce96"
     }
   },
-  "pair_id": "sha256:51748c03c651c86f51e7302b018714ac6bb8be70e3298fa56b9aaf6a74791b29",
+  "pair_id": "sha256:bb7c06b49c6148e573b615fc8dda0d8bc0e330dbb8ced51868dcef7be59629c9",
   "project": {
     "helper_overlay_sha256": "sha256:c81a787bd67db7a5eb8cc081bc4d8b7d0c9de02c70058a5b13b78416f5bd806d",
     "helper_protocol": 1,
